@@ -1,0 +1,12 @@
+C:\Users\N-1834\source\repos\aprendendoPluginRevit\aprendendoPluginRevit\bin\Debug\net8.0\aprendendoPluginRevit.dll
+C:\Users\N-1834\source\repos\aprendendoPluginRevit\aprendendoPluginRevit\bin\Debug\net8.0\aprendendoPluginRevit.deps.json
+C:\Users\N-1834\source\repos\aprendendoPluginRevit\aprendendoPluginRevit\bin\Debug\net8.0\aprendendoPluginRevit.pdb
+C:\Users\N-1834\source\repos\aprendendoPluginRevit\aprendendoPluginRevit\obj\Debug\net8.0\aprendendoPluginRevit.csproj.AssemblyReference.cache
+C:\Users\N-1834\source\repos\aprendendoPluginRevit\aprendendoPluginRevit\obj\Debug\net8.0\aprendendoPluginRevit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\N-1834\source\repos\aprendendoPluginRevit\aprendendoPluginRevit\obj\Debug\net8.0\aprendendoPluginRevit.AssemblyInfoInputs.cache
+C:\Users\N-1834\source\repos\aprendendoPluginRevit\aprendendoPluginRevit\obj\Debug\net8.0\aprendendoPluginRevit.AssemblyInfo.cs
+C:\Users\N-1834\source\repos\aprendendoPluginRevit\aprendendoPluginRevit\obj\Debug\net8.0\aprendendoPluginRevit.csproj.CoreCompileInputs.cache
+C:\Users\N-1834\source\repos\aprendendoPluginRevit\aprendendoPluginRevit\obj\Debug\net8.0\aprendendoPluginRevit.dll
+C:\Users\N-1834\source\repos\aprendendoPluginRevit\aprendendoPluginRevit\obj\Debug\net8.0\refint\aprendendoPluginRevit.dll
+C:\Users\N-1834\source\repos\aprendendoPluginRevit\aprendendoPluginRevit\obj\Debug\net8.0\aprendendoPluginRevit.pdb
+C:\Users\N-1834\source\repos\aprendendoPluginRevit\aprendendoPluginRevit\obj\Debug\net8.0\ref\aprendendoPluginRevit.dll
