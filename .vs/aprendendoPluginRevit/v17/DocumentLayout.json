@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\N-1834\\source\\repos\\aprendendoPluginRevit\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BCC2FA3A-B08F-4433-8FE4-BD81831FD479}|aprendendoPluginRevit\\aprendendoPluginRevit.csproj|c:\\users\\n-1834\\source\\repos\\aprendendopluginrevit\\aprendendopluginrevit\\modificaralturaporta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BCC2FA3A-B08F-4433-8FE4-BD81831FD479}|aprendendoPluginRevit\\aprendendoPluginRevit.csproj|solutionrelative:aprendendopluginrevit\\modificaralturaporta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BCC2FA3A-B08F-4433-8FE4-BD81831FD479}|aprendendoPluginRevit\\aprendendoPluginRevit.csproj|c:\\users\\n-1834\\source\\repos\\aprendendopluginrevit\\aprendendopluginrevit\\aplicacaoexterna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCC2FA3A-B08F-4433-8FE4-BD81831FD479}|aprendendoPluginRevit\\aprendendoPluginRevit.csproj|solutionrelative:aprendendopluginrevit\\aplicacaoexterna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +19,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ModificarAlturaPorta.cs",
-              "DocumentMoniker": "C:\\Users\\N-1834\\source\\repos\\aprendendoPluginRevit\\aprendendoPluginRevit\\ModificarAlturaPorta.cs",
-              "RelativeDocumentMoniker": "aprendendoPluginRevit\\ModificarAlturaPorta.cs",
-              "ToolTip": "C:\\Users\\N-1834\\source\\repos\\aprendendoPluginRevit\\aprendendoPluginRevit\\ModificarAlturaPorta.cs",
-              "RelativeToolTip": "aprendendoPluginRevit\\ModificarAlturaPorta.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Title": "AplicacaoExterna.cs",
+              "DocumentMoniker": "C:\\Users\\N-1834\\source\\repos\\aprendendoPluginRevit\\aprendendoPluginRevit\\AplicacaoExterna.cs",
+              "RelativeDocumentMoniker": "aprendendoPluginRevit\\AplicacaoExterna.cs",
+              "ToolTip": "C:\\Users\\N-1834\\source\\repos\\aprendendoPluginRevit\\aprendendoPluginRevit\\AplicacaoExterna.cs",
+              "RelativeToolTip": "aprendendoPluginRevit\\AplicacaoExterna.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T16:42:47.883Z",
+              "WhenOpened": "2025-09-11T12:13:55.237Z",
               "EditorCaption": ""
             }
           ]

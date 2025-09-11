@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("aprendendoPluginRevit")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5cbd4d754d629b7e0781a2b6722e0f52bc8395ff")]
 [assembly: System.Reflection.AssemblyProductAttribute("aprendendoPluginRevit")]
 [assembly: System.Reflection.AssemblyTitleAttribute("aprendendoPluginRevit")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

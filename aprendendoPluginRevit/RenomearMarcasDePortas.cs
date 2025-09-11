@@ -33,7 +33,7 @@ namespace aprendendoPluginRevit
 
                     foreach (Element porta in portas)
                     {
-                        Parameter parametroMarca = porta.LookupParameter("Marca");
+                        Parameter parametroMarca = porta.get_Parameter(BuiltInParameter.ALL_MODEL_MARK);
 
                         if (parametroMarca != null && !parametroMarca.IsReadOnly)
                         {
